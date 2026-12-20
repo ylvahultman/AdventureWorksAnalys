@@ -1,0 +1,19 @@
+# Virtuell miljö
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Miljövariabler
+.env
+
+# VS Code
+.vscode/
+
+# Databasfiler
+*.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
